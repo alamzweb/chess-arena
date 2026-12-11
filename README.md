@@ -4,7 +4,7 @@ A clean, browser-based chess web application built with HTML, CSS, and vanilla J
 
 ## Version
 
-- **Current Release:** `v1.0.0`
+- **Current Release:** `v2.0.0`
 
 ## Features
 
@@ -36,10 +36,21 @@ chess-arena/
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/alamzwebs/chess-arena.git
+   git clone https://github.com/alamzweb/chess-arena.git
    cd chess-arena/app
    ```
 2. Open `app/index.html` in your browser, or serve the `app/` folder using a local static server (such as VS Code Live Server or `python -m http.server 8000`).
+
+## Time Controls
+
+Each time control is written as **Starting Minutes + Move Increment (seconds)**:
+
+| Preset | Starting Clock | Bonus per Move | Description |
+| :--- | :--- | :--- | :--- |
+| **3+0 Blitz** | 3:00 | +0 seconds | Fast-paced 3-minute game with no extra time added per move. |
+| **5+0 Blitz** | 5:00 | +0 seconds | Classic 5-minute blitz game with no extra time added per move. |
+| **10+0 Rapid** | 10:00 | +0 seconds | Slower 10-minute rapid game with no extra time added per move. |
+| **10+5 Rapid** | 10:00 | +5 seconds | 10-minute rapid game where 5 seconds are added to your clock after each move (starting after the opening move). |
 
 ## Author
 
