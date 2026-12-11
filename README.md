@@ -37,9 +37,9 @@ chess-arena/
 1. Clone the repository:
    ```bash
    git clone https://github.com/alamzwebs/chess-arena.git
-   cd chess-arena
+   cd chess-arena/app
    ```
-2. Open `app/index.html` in your browser, or serve the `app/` folder using a local static server (such as VS Code Live Server or `npx serve app`).
+2. Open `app/index.html` in your browser, or serve the `app/` folder using a local static server (such as VS Code Live Server or `python -m http.server 8000`).
 
 ## Author
 
