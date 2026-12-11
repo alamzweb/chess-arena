@@ -41,6 +41,11 @@ chess-arena/
    ```
 2. Open `app/index.html` in your browser, or serve the `app/` folder using a local static server (such as VS Code Live Server or `python -m http.server 8000`).
 
+### Play Online
+
+1. Visit [Chess Arena](https://chess-arena.wasmer.app/).
+2. Play the game!!
+
 ## Time Controls
 
 Each time control is written as **Starting Minutes + Move Increment (seconds)**:
